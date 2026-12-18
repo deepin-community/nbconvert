@@ -27,10 +27,10 @@ index 23d4353..e78a4ac 100644
  {%- endblock html_head_js -%}
  
 diff --git a/nbconvert/exporters/html.py b/nbconvert/exporters/html.py
-index d63699c..6665f81 100644
+index 56724b0..9e135e6 100644
 --- a/nbconvert/exporters/html.py
 +++ b/nbconvert/exporters/html.py
-@@ -106,20 +106,20 @@ class HTMLExporter(TemplateExporter):
+@@ -107,20 +107,20 @@ class HTMLExporter(TemplateExporter):
      )
  
      require_js_url = Unicode(
@@ -55,7 +55,7 @@ index d63699c..6665f81 100644
          """,
      ).tag(config=True)
  
-@@ -133,11 +133,11 @@ class HTMLExporter(TemplateExporter):
+@@ -134,11 +134,11 @@ class HTMLExporter(TemplateExporter):
      )
  
      jquery_url = Unicode(
@@ -70,7 +70,7 @@ index d63699c..6665f81 100644
      ).tag(config=True)
  
 diff --git a/share/templates/base/mathjax.html.j2 b/share/templates/base/mathjax.html.j2
-index e289888..1703191 100644
+index fe7c85c..7a5bc59 100644
 --- a/share/templates/base/mathjax.html.j2
 +++ b/share/templates/base/mathjax.html.j2
 @@ -1,5 +1,5 @@
