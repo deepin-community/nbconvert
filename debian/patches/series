@@ -5,3 +5,5 @@ fix-invalid-escape-sequence-in-docstrings.patch
 set-nbsphinx_allow_errors-in-sphinx-conf.patch
 dont-use-intersphinx-during-build.patch
 skip-test_default_config-due-to-jupyter-core-4.11.2.patch
+0001-Merge-commit-from-fork.patch
+0002-Merge-commit-from-fork.patch
